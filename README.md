@@ -4,7 +4,20 @@ Guias práticos de estudo e troubleshooting de José Idelfonso Xavier Firmino �
 
 Este repositório reúne procedimentos para diagnosticar problemas comuns de usuários, computadores, impressoras e redes de forma organizada: entender o sintoma, isolar a causa, aplicar a correção, validar com o usuário e registrar o atendimento.
 
-> Este é um repositório de documentação e estudo. Não há código para executar; basta ler este `README.md` no GitHub.
+> Este é um repositório de documentação e estudo. Não há código para executar; basta ler os guias no GitHub.
+
+## Guias completos passo a passo
+
+Cada guia segue o mesmo formato: sintoma → causas prováveis → passo a passo → quando escalar.
+
+- [Computador lento](computador-lento.md)
+- [Notebook sem internet / Wi-Fi](sem-internet-wifi-notebook.md)
+- [Impressora não imprime](impressora-nao-imprime.md)
+- [Senha esquecida e primeiro acesso](primeiro-acesso-e-senha.md)
+- [Tela azul e travamento](tela-azul-e-travamento.md)
+- [Backup dos arquivos do usuário](backup-arquivos-usuario.md)
+
+Os resumos rápidos por tema continuam abaixo, neste README.
 
 ## Tecnologias e ferramentas citadas
 
